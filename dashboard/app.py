@@ -498,11 +498,23 @@ with st.sidebar:
         st.title("DataPulse")
 
     # Keep the additional analytics page directly below the DataPulse logo.
-    st.page_link(
-        "pages/6_Quality_Scoring_Evaluation.py",
-        label="Quality Scoring Evaluation",
-        icon="📈"
-    )
+    # Use an absolute path so Streamlit resolves the page consistently
+    # when the app is launched from Streamlit Community Cloud.
+    phase3_page_path = (
+        APP_DIR / "pages" / "6_Quality_Scoring_Evaluation.py"
+    ).resolve()
+
+    if phase3_page_path.is_file():
+        st.page_link(
+            str(phase3_page_path),
+            label="Quality Scoring Evaluation",
+            icon="📈"
+        )
+    else:
+        st.warning(
+            "Quality Scoring Evaluation page was not found. "
+            f"Expected file: {phase3_page_path}"
+        )
 
     st.divider()
     st.caption("NAVIGATION")

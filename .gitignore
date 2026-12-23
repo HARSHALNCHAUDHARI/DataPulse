@@ -1,44 +1,56 @@
+# ==========================================
+# DataPulse - Git Ignore Configuration
+# ==========================================
 
-# Python virtual environment
+# Python virtual environments
 .venv/
 venv/
 env/
 
-# Python cache
+# Python cache files
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
+*$py.class
 
 # Jupyter checkpoints
 .ipynb_checkpoints/
 
-# Logs
+# Log files
 *.log
+logs/
 
 # Environment variables and secrets
 .env
 .env.*
+!.env.example
 
-# IDE files
+# IDE configuration
 .vscode/
 .idea/
 
-# OS files
+# Operating system files
 .DS_Store
 Thumbs.db
 
-
-# Large datasets
+# Large datasets - keep outside GitHub
 data/raw/
 data/processed/
 
-# Python environment
-.venv/
-__pycache__/
-.ipynb_checkpoints/
+# Spark temporary and generated files
+spark-warehouse/
+metastore_db/
+derby.log/
 
-# Logs
-*.log
+# Temporary files
+*.tmp
+*.bak
 
-# Secrets
-.env
+# Build and distribution files
+build/
+dist/
+*.egg-info/
+
+# Test and coverage cache
+.pytest_cache/
+.coverage
+htmlcov/

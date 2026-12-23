@@ -1,0 +1,643 @@
+{
+  "report_name": "DataPulse Before and After Cleaning Quality Comparison",
+  "version": "3.0",
+  "generated_at_utc": "2026-12-23T11:48:48.128659+00:00",
+  "dataset": {
+    "name": "fhvhv_tripdata_2026-10.parquet",
+    "total_records": 22711570,
+    "total_columns": 25
+  },
+  "scoring_method": "Both datasets are rescored using v3 column scores: weighted average of applicable dimensions per column, then arithmetic mean of column scores for the dataset.",
+  "weights": {
+    "completeness": 0.25,
+    "uniqueness": 0.25,
+    "validity": 0.25,
+    "consistency": 0.25
+  },
+  "before": {
+    "dimension_scores": {
+      "completeness": 98.8706,
+      "uniqueness": 99.9999,
+      "validity": 99.9758,
+      "consistency": 98.9344
+    },
+    "overall_score": 98.7741,
+    "metrics": {
+      "records": 22711570,
+      "columns": 25,
+      "missing_cells": 6412472,
+      "composite_key_records_analysed": 22711570,
+      "composite_key_duplicate_groups": 31,
+      "composite_key_duplicate_excess_records": 31,
+      "dimension_scores": {
+        "completeness": 98.8706,
+        "uniqueness": 99.9999,
+        "validity": 99.9758,
+        "consistency": 98.9344
+      },
+      "overall_score": 98.7741,
+      "column_scores": {
+        "hvfhs_license_num": {
+          "score": 99.9999,
+          "dimensions": {
+            "completeness": 100.0,
+            "uniqueness": 99.9999
+          },
+          "evidence": {
+            "missing_count": 0,
+            "uniqueness_scope": "configured_composite_key_constraint",
+            "composite_key_duplicate_excess_records": 31
+          }
+        },
+        "dispatching_base_num": {
+          "score": 99.9999,
+          "dimensions": {
+            "completeness": 100.0,
+            "uniqueness": 99.9999
+          },
+          "evidence": {
+            "missing_count": 0,
+            "uniqueness_scope": "configured_composite_key_constraint",
+            "composite_key_duplicate_excess_records": 31
+          }
+        },
+        "originating_base_num": {
+          "score": 71.7659,
+          "dimensions": {
+            "completeness": 71.7659
+          },
+          "evidence": {
+            "missing_count": 6412418
+          }
+        },
+        "request_datetime": {
+          "score": 99.0988,
+          "dimensions": {
+            "completeness": 100.0,
+            "consistency": 98.1975
+          },
+          "evidence": {
+            "missing_count": 0,
+            "max_consistency_rule_hit_percentage": 1.802456
+          }
+        },
+        "on_scene_datetime": {
+          "score": 99.0987,
+          "dimensions": {
+            "completeness": 99.9998,
+            "consistency": 98.1975
+          },
+          "evidence": {
+            "missing_count": 54,
+            "max_consistency_rule_hit_percentage": 1.802456
+          }
+        },
+        "pickup_datetime": {
+          "score": 99.6087,
+          "dimensions": {
+            "completeness": 100.0,
+            "uniqueness": 99.9999,
+            "consistency": 98.8262
+          },
+          "evidence": {
+            "missing_count": 0,
+            "uniqueness_scope": "configured_composite_key_constraint",
+            "composite_key_duplicate_excess_records": 31,
+            "max_consistency_rule_hit_percentage": 1.173838
+          }
+        },
+        "dropoff_datetime": {
+          "score": 99.9084,
+          "dimensions": {
+            "completeness": 100.0,
+            "uniqueness": 99.9999,
+            "consistency": 99.7253
+          },
+          "evidence": {
+            "missing_count": 0,
+            "uniqueness_scope": "configured_composite_key_constraint",
+            "composite_key_duplicate_excess_records": 31,
+            "max_consistency_rule_hit_percentage": 0.27471
+          }
+        },
+        "PULocationID": {
+          "score": 99.9999,
+          "dimensions": {
+            "completeness": 100.0,
+            "uniqueness": 99.9999
+          },
+          "evidence": {
+            "missing_count": 0,
+            "uniqueness_scope": "configured_composite_key_constraint",
+            "composite_key_duplicate_excess_records": 31
+          }
+        },
+        "DOLocationID": {
+          "score": 99.9999,
+          "dimensions": {
+            "completeness": 100.0,
+            "uniqueness": 99.9999
+          },
+          "evidence": {
+            "missing_count": 0,
+            "uniqueness_scope": "configured_composite_key_constraint",
+            "composite_key_duplicate_excess_records": 31
+          }
+        },
+        "trip_miles": {
+          "score": 99.9939,
+          "dimensions": {
+            "completeness": 100.0,
+            "validity": 99.9879
+          },
+          "evidence": {
+            "missing_count": 0,
+            "max_validity_rule_hit_percentage": 0.012148
+          }
+        },
+        "trip_time": {
+          "score": 99.8857,
+          "dimensions": {
+            "completeness": 100.0,
+            "validity": 99.9317,
+            "consistency": 99.7253
+          },
+          "evidence": {
+            "missing_count": 0,
+            "max_validity_rule_hit_percentage": 0.068265,
+            "max_consistency_rule_hit_percentage": 0.27471
+          }
+        },
+        "base_passenger_fare": {
+          "score": 99.9919,
+          "dimensions": {
+            "completeness": 100.0,
+            "validity": 99.9838
+          },
+          "evidence": {
+            "missing_count": 0,
+            "max_validity_rule_hit_percentage": 0.016203
+          }
+        },
+        "tolls": {
+          "score": 100.0,
+          "dimensions": {
+            "completeness": 100.0
+          },
+          "evidence": {
+            "missing_count": 0
+          }
+        },
+        "bcf": {
+          "score": 100.0,
+          "dimensions": {
+            "completeness": 100.0
+          },
+          "evidence": {
+            "missing_count": 0
+          }
+        },
+        "sales_tax": {
+          "score": 100.0,
+          "dimensions": {
+            "completeness": 100.0
+          },
+          "evidence": {
+            "missing_count": 0
+          }
+        },
+        "congestion_surcharge": {
+          "score": 100.0,
+          "dimensions": {
+            "completeness": 100.0
+          },
+          "evidence": {
+            "missing_count": 0
+          }
+        },
+        "airport_fee": {
+          "score": 100.0,
+          "dimensions": {
+            "completeness": 100.0
+          },
+          "evidence": {
+            "missing_count": 0
+          }
+        },
+        "tips": {
+          "score": 100.0,
+          "dimensions": {
+            "completeness": 100.0
+          },
+          "evidence": {
+            "missing_count": 0
+          }
+        },
+        "driver_pay": {
+          "score": 100.0,
+          "dimensions": {
+            "completeness": 100.0,
+            "validity": 100.0
+          },
+          "evidence": {
+            "missing_count": 0,
+            "max_validity_rule_hit_percentage": 3.1e-05
+          }
+        },
+        "shared_request_flag": {
+          "score": 100.0,
+          "dimensions": {
+            "completeness": 100.0
+          },
+          "evidence": {
+            "missing_count": 0
+          }
+        },
+        "shared_match_flag": {
+          "score": 100.0,
+          "dimensions": {
+            "completeness": 100.0
+          },
+          "evidence": {
+            "missing_count": 0
+          }
+        },
+        "access_a_ride_flag": {
+          "score": 100.0,
+          "dimensions": {
+            "completeness": 100.0
+          },
+          "evidence": {
+            "missing_count": 0
+          }
+        },
+        "wav_request_flag": {
+          "score": 100.0,
+          "dimensions": {
+            "completeness": 100.0
+          },
+          "evidence": {
+            "missing_count": 0
+          }
+        },
+        "wav_match_flag": {
+          "score": 100.0,
+          "dimensions": {
+            "completeness": 100.0
+          },
+          "evidence": {
+            "missing_count": 0
+          }
+        },
+        "cbd_congestion_fee": {
+          "score": 100.0,
+          "dimensions": {
+            "completeness": 100.0
+          },
+          "evidence": {
+            "missing_count": 0
+          }
+        }
+      },
+      "rule_hit_counts": {
+        "Zero trip distance": 2759,
+        "Negative trip distance": 0,
+        "Zero trip duration": 84,
+        "Negative trip duration": 0,
+        "Trip duration exceeds 2 hours": 15504,
+        "Negative passenger fare": 3680,
+        "Negative driver payment": 7,
+        "Pickup before request": 266597,
+        "Request before on-scene time": 409366,
+        "Pickup before on-scene time": 235,
+        "On-scene time before pickup": 235,
+        "Duration mismatch above 5 minutes": 62391
+      }
+    }
+  },
+  "after": {
+    "dimension_scores": {
+      "completeness": 98.8706,
+      "uniqueness": 99.9999,
+      "validity": 99.9758,
+      "consistency": 98.9344
+    },
+    "overall_score": 98.7741,
+    "metrics": {
+      "records": 22711570,
+      "columns": 25,
+      "missing_cells": 6412472,
+      "composite_key_records_analysed": 22711570,
+      "composite_key_duplicate_groups": 31,
+      "composite_key_duplicate_excess_records": 31,
+      "dimension_scores": {
+        "completeness": 98.8706,
+        "uniqueness": 99.9999,
+        "validity": 99.9758,
+        "consistency": 98.9344
+      },
+      "overall_score": 98.7741,
+      "column_scores": {
+        "hvfhs_license_num": {
+          "score": 99.9999,
+          "dimensions": {
+            "completeness": 100.0,
+            "uniqueness": 99.9999
+          },
+          "evidence": {
+            "missing_count": 0,
+            "uniqueness_scope": "configured_composite_key_constraint",
+            "composite_key_duplicate_excess_records": 31
+          }
+        },
+        "dispatching_base_num": {
+          "score": 99.9999,
+          "dimensions": {
+            "completeness": 100.0,
+            "uniqueness": 99.9999
+          },
+          "evidence": {
+            "missing_count": 0,
+            "uniqueness_scope": "configured_composite_key_constraint",
+            "composite_key_duplicate_excess_records": 31
+          }
+        },
+        "originating_base_num": {
+          "score": 71.7659,
+          "dimensions": {
+            "completeness": 71.7659
+          },
+          "evidence": {
+            "missing_count": 6412418
+          }
+        },
+        "request_datetime": {
+          "score": 99.0988,
+          "dimensions": {
+            "completeness": 100.0,
+            "consistency": 98.1975
+          },
+          "evidence": {
+            "missing_count": 0,
+            "max_consistency_rule_hit_percentage": 1.802456
+          }
+        },
+        "on_scene_datetime": {
+          "score": 99.0987,
+          "dimensions": {
+            "completeness": 99.9998,
+            "consistency": 98.1975
+          },
+          "evidence": {
+            "missing_count": 54,
+            "max_consistency_rule_hit_percentage": 1.802456
+          }
+        },
+        "pickup_datetime": {
+          "score": 99.6087,
+          "dimensions": {
+            "completeness": 100.0,
+            "uniqueness": 99.9999,
+            "consistency": 98.8262
+          },
+          "evidence": {
+            "missing_count": 0,
+            "uniqueness_scope": "configured_composite_key_constraint",
+            "composite_key_duplicate_excess_records": 31,
+            "max_consistency_rule_hit_percentage": 1.173838
+          }
+        },
+        "dropoff_datetime": {
+          "score": 99.9084,
+          "dimensions": {
+            "completeness": 100.0,
+            "uniqueness": 99.9999,
+            "consistency": 99.7253
+          },
+          "evidence": {
+            "missing_count": 0,
+            "uniqueness_scope": "configured_composite_key_constraint",
+            "composite_key_duplicate_excess_records": 31,
+            "max_consistency_rule_hit_percentage": 0.27471
+          }
+        },
+        "PULocationID": {
+          "score": 99.9999,
+          "dimensions": {
+            "completeness": 100.0,
+            "uniqueness": 99.9999
+          },
+          "evidence": {
+            "missing_count": 0,
+            "uniqueness_scope": "configured_composite_key_constraint",
+            "composite_key_duplicate_excess_records": 31
+          }
+        },
+        "DOLocationID": {
+          "score": 99.9999,
+          "dimensions": {
+            "completeness": 100.0,
+            "uniqueness": 99.9999
+          },
+          "evidence": {
+            "missing_count": 0,
+            "uniqueness_scope": "configured_composite_key_constraint",
+            "composite_key_duplicate_excess_records": 31
+          }
+        },
+        "trip_miles": {
+          "score": 99.9939,
+          "dimensions": {
+            "completeness": 100.0,
+            "validity": 99.9879
+          },
+          "evidence": {
+            "missing_count": 0,
+            "max_validity_rule_hit_percentage": 0.012148
+          }
+        },
+        "trip_time": {
+          "score": 99.8857,
+          "dimensions": {
+            "completeness": 100.0,
+            "validity": 99.9317,
+            "consistency": 99.7253
+          },
+          "evidence": {
+            "missing_count": 0,
+            "max_validity_rule_hit_percentage": 0.068265,
+            "max_consistency_rule_hit_percentage": 0.27471
+          }
+        },
+        "base_passenger_fare": {
+          "score": 99.9919,
+          "dimensions": {
+            "completeness": 100.0,
+            "validity": 99.9838
+          },
+          "evidence": {
+            "missing_count": 0,
+            "max_validity_rule_hit_percentage": 0.016203
+          }
+        },
+        "tolls": {
+          "score": 100.0,
+          "dimensions": {
+            "completeness": 100.0
+          },
+          "evidence": {
+            "missing_count": 0
+          }
+        },
+        "bcf": {
+          "score": 100.0,
+          "dimensions": {
+            "completeness": 100.0
+          },
+          "evidence": {
+            "missing_count": 0
+          }
+        },
+        "sales_tax": {
+          "score": 100.0,
+          "dimensions": {
+            "completeness": 100.0
+          },
+          "evidence": {
+            "missing_count": 0
+          }
+        },
+        "congestion_surcharge": {
+          "score": 100.0,
+          "dimensions": {
+            "completeness": 100.0
+          },
+          "evidence": {
+            "missing_count": 0
+          }
+        },
+        "airport_fee": {
+          "score": 100.0,
+          "dimensions": {
+            "completeness": 100.0
+          },
+          "evidence": {
+            "missing_count": 0
+          }
+        },
+        "tips": {
+          "score": 100.0,
+          "dimensions": {
+            "completeness": 100.0
+          },
+          "evidence": {
+            "missing_count": 0
+          }
+        },
+        "driver_pay": {
+          "score": 100.0,
+          "dimensions": {
+            "completeness": 100.0,
+            "validity": 100.0
+          },
+          "evidence": {
+            "missing_count": 0,
+            "max_validity_rule_hit_percentage": 3.1e-05
+          }
+        },
+        "shared_request_flag": {
+          "score": 100.0,
+          "dimensions": {
+            "completeness": 100.0
+          },
+          "evidence": {
+            "missing_count": 0
+          }
+        },
+        "shared_match_flag": {
+          "score": 100.0,
+          "dimensions": {
+            "completeness": 100.0
+          },
+          "evidence": {
+            "missing_count": 0
+          }
+        },
+        "access_a_ride_flag": {
+          "score": 100.0,
+          "dimensions": {
+            "completeness": 100.0
+          },
+          "evidence": {
+            "missing_count": 0
+          }
+        },
+        "wav_request_flag": {
+          "score": 100.0,
+          "dimensions": {
+            "completeness": 100.0
+          },
+          "evidence": {
+            "missing_count": 0
+          }
+        },
+        "wav_match_flag": {
+          "score": 100.0,
+          "dimensions": {
+            "completeness": 100.0
+          },
+          "evidence": {
+            "missing_count": 0
+          }
+        },
+        "cbd_congestion_fee": {
+          "score": 100.0,
+          "dimensions": {
+            "completeness": 100.0
+          },
+          "evidence": {
+            "missing_count": 0
+          }
+        }
+      },
+      "rule_hit_counts": {
+        "Zero trip distance": 2759,
+        "Negative trip distance": 0,
+        "Zero trip duration": 84,
+        "Negative trip duration": 0,
+        "Trip duration exceeds 2 hours": 15504,
+        "Negative passenger fare": 3680,
+        "Negative driver payment": 7,
+        "Pickup before request": 266597,
+        "Request before on-scene time": 409366,
+        "Pickup before on-scene time": 235,
+        "On-scene time before pickup": 235,
+        "Duration mismatch above 5 minutes": 62391
+      }
+    }
+  },
+  "change": {
+    "dimension_score_points": {
+      "completeness": 0.0,
+      "uniqueness": 0.0,
+      "validity": 0.0,
+      "consistency": 0.0
+    },
+    "overall_score_points": 0.0,
+    "records_removed": 0
+  },
+  "baseline_reconciliation": {
+    "saved_v3_score": 98.7741,
+    "recomputed_raw_score": 98.7741,
+    "difference": 0.0,
+    "note": "The saved score report and before/after report should use the same scoring config and source findings. Investigate any difference before publication."
+  },
+  "limitations": [
+    "Raw data is read-only and never overwritten.",
+    "Composite-key uniqueness is a proxy, not proof of duplicate business events.",
+    "Validity and consistency findings are investigation candidates, not confirmed defects.",
+    "WAV match/request is excluded pending official TLC business-definition verification.",
+    "A no-change result is valid when the conservative cleaning rules do not affect measured quality indicators."
+  ],
+  "status": "completed_provisional_apples_to_apples_comparison"
+}

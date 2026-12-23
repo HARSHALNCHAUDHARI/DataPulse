@@ -1,0 +1,171 @@
+{
+  "report_name": "DataPulse Spark versus Pandas Benchmark",
+  "generated_at_utc": "2026-12-23T11:50:29.990821+00:00",
+  "source": "C:\\Harshal\\Project\\DataPulse\\data\\raw\\fhvhv_tripdata_2026-10.parquet",
+  "benchmark_column": "trip_miles",
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10",
+    "pandas": "2.3.3",
+    "pyarrow": "19.0.1",
+    "spark": "3.5.9",
+    "cpu_count": 18,
+    "spark_master": "local[4]",
+    "psutil_available": true
+  },
+  "results": [
+    {
+      "target_rows": 100000,
+      "actual_rows": 100000,
+      "sample_creation_seconds": 0.0163,
+      "repeats": 3,
+      "spark": {
+        "read_and_count_seconds_runs": [
+          0.6381,
+          0.0587,
+          0.0506
+        ],
+        "aggregation_seconds_runs": [
+          0.3842,
+          0.0785,
+          0.0728
+        ],
+        "median_read_and_count_seconds": 0.0587,
+        "median_aggregation_seconds": 0.0785,
+        "last_run_metrics": {
+          "avg_trip_miles": 5.933032429999966,
+          "null_trip_miles": 0
+        },
+        "rss_before_mb": 582.62,
+        "rss_after_mb": 607.72
+      },
+      "pandas": {
+        "read_seconds_runs": [
+          0.3383,
+          0.0023,
+          0.0021
+        ],
+        "aggregation_seconds_runs": [
+          0.0021,
+          0.0004,
+          0.0004
+        ],
+        "median_read_seconds": 0.0023,
+        "median_aggregation_seconds": 0.0004,
+        "last_run_metrics": {
+          "avg_trip_miles": 5.933032429999999,
+          "null_trip_miles": 0
+        },
+        "rss_before_mb": 606.4,
+        "rss_after_mb": 608.12,
+        "status": "completed"
+      },
+      "same_sample_verified": true
+    },
+    {
+      "target_rows": 1000000,
+      "actual_rows": 1000000,
+      "sample_creation_seconds": 0.0259,
+      "repeats": 3,
+      "spark": {
+        "read_and_count_seconds_runs": [
+          0.0542,
+          0.0471,
+          0.0446
+        ],
+        "aggregation_seconds_runs": [
+          0.0964,
+          0.0686,
+          0.0633
+        ],
+        "median_read_and_count_seconds": 0.0471,
+        "median_aggregation_seconds": 0.0686,
+        "last_run_metrics": {
+          "avg_trip_miles": 5.121887925999934,
+          "null_trip_miles": 0
+        },
+        "rss_before_mb": 653.84,
+        "rss_after_mb": 662.69
+      },
+      "pandas": {
+        "read_seconds_runs": [
+          0.0107,
+          0.0059,
+          0.0046
+        ],
+        "aggregation_seconds_runs": [
+          0.0025,
+          0.002,
+          0.0023
+        ],
+        "median_read_seconds": 0.0059,
+        "median_aggregation_seconds": 0.0023,
+        "last_run_metrics": {
+          "avg_trip_miles": 5.121887926000002,
+          "null_trip_miles": 0
+        },
+        "rss_before_mb": 662.7,
+        "rss_after_mb": 663.2,
+        "status": "completed"
+      },
+      "same_sample_verified": true
+    },
+    {
+      "target_rows": 10000000,
+      "actual_rows": 10000000,
+      "sample_creation_seconds": 0.2178,
+      "repeats": 3,
+      "spark": {
+        "read_and_count_seconds_runs": [
+          0.0537,
+          0.0503,
+          0.0449
+        ],
+        "aggregation_seconds_runs": [
+          0.0973,
+          0.0898,
+          0.1114
+        ],
+        "median_read_and_count_seconds": 0.0503,
+        "median_aggregation_seconds": 0.0973,
+        "last_run_metrics": {
+          "avg_trip_miles": 4.981662070400136,
+          "null_trip_miles": 0
+        },
+        "rss_before_mb": 758.78,
+        "rss_after_mb": 773.8
+      },
+      "pandas": {
+        "read_seconds_runs": [
+          0.0453,
+          0.0428,
+          0.0414
+        ],
+        "aggregation_seconds_runs": [
+          0.0271,
+          0.0277,
+          0.0267
+        ],
+        "median_read_seconds": 0.0428,
+        "median_aggregation_seconds": 0.0271,
+        "last_run_metrics": {
+          "avg_trip_miles": 4.981662070400004,
+          "null_trip_miles": 0
+        },
+        "rss_before_mb": 773.8,
+        "rss_after_mb": 857.76,
+        "status": "completed"
+      },
+      "same_sample_verified": true
+    }
+  ],
+  "methodology": "A deterministic prefix sample for each target size is streamed once to a temporary Parquet file. Spark and Pandas both read that exact same sample and compute average trip_miles and null count. Timings are repeated and medians are reported. Sample creation time is reported separately and excluded from engine timings.",
+  "caveats": [
+    "Results describe this machine and this workload; they are not universal engine rankings.",
+    "Process-tree RSS is sampled before and after each run, not a continuous peak-memory measurement.",
+    "Spark startup/JVM warm-up and operating-system file cache can affect timings; compare medians and retain environment details.",
+    "Temporary sample files are deleted automatically when the script exits.",
+    "The raw source Parquet is read-only and never overwritten."
+  ],
+  "status": "completed"
+}

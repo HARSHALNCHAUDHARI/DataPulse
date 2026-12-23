@@ -1,0 +1,42 @@
+{
+    "report_name": "DataPulse Rule Audit Configuration",
+    "status_values": [
+        "requires_investigation",
+        "business_rule_validation_required",
+        "measurement_definition_review_required",
+        "confirmed_defect"
+    ],
+    "policy": "No rule is considered a confirmed defect without documented source semantics or independent validation.",
+    "review_priorities": [
+        {
+            "issue": "WAV match without WAV request",
+            "priority": "high",
+            "required_evidence": "Official dataset field definitions and permitted WAV request/match combinations."
+        },
+        {
+            "issue": "Negative passenger fare or driver payment",
+            "priority": "high",
+            "required_evidence": "TLC fare/payment business rules, including refunds and adjustments."
+        },
+        {
+            "issue": "Timestamp ordering",
+            "priority": "high",
+            "required_evidence": "Timestamp definitions, timezone conventions and event lifecycle semantics."
+        },
+        {
+            "issue": "Duration mismatch",
+            "priority": "medium",
+            "required_evidence": "trip_time unit and definition compared with pickup/dropoff timestamp calculation."
+        },
+        {
+            "issue": "Composite-key repetitions",
+            "priority": "medium",
+            "required_evidence": "Inspect repeated source rows and confirm key uniqueness guarantees."
+        },
+        {
+            "issue": "IQR outliers",
+            "priority": "medium",
+            "required_evidence": "Distribution context and domain thresholds; outlier status alone is not invalidity."
+        }
+    ]
+}

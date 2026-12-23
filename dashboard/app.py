@@ -62,6 +62,11 @@ st.markdown(
             border-right: 1px solid #263244;
         }
 
+        /* Hide Streamlit's automatic page list; the page link is placed below the logo. */
+        section[data-testid="stSidebar"] [data-testid="stSidebarNav"] {
+            display: none;
+        }
+
         div[data-testid="stMetric"] {
             background-color: #172235;
             border: 1px solid #263750;
@@ -491,6 +496,13 @@ with st.sidebar:
         )
     else:
         st.title("DataPulse")
+
+    # Keep the additional analytics page directly below the DataPulse logo.
+    st.page_link(
+        "pages/6_Quality_Scoring_Evaluation.py",
+        label="Quality Scoring Evaluation",
+        icon="📈"
+    )
 
     st.divider()
     st.caption("NAVIGATION")

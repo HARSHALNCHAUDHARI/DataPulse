@@ -1,0 +1,73 @@
+{
+  "version": "3.0",
+  "weights": {
+    "completeness": 0.25,
+    "uniqueness": 0.25,
+    "validity": 0.25,
+    "consistency": 0.25
+  },
+  "composite_key_columns": [
+    "hvfhs_license_num",
+    "dispatching_base_num",
+    "pickup_datetime",
+    "dropoff_datetime",
+    "PULocationID",
+    "DOLocationID"
+  ],
+  "validity_issue_map": {
+    "trip_miles": [
+      "Zero trip distance",
+      "Negative trip distance"
+    ],
+    "trip_time": [
+      "Zero trip duration",
+      "Negative trip duration",
+      "Trip duration exceeds 2 hours"
+    ],
+    "base_passenger_fare": [
+      "Negative passenger fare"
+    ],
+    "driver_pay": [
+      "Negative driver payment"
+    ]
+  },
+  "consistency_issue_map": {
+    "request_datetime": [
+      "Pickup before request",
+      "Request before on-scene time"
+    ],
+    "on_scene_datetime": [
+      "Request before on-scene time",
+      "Pickup before on-scene time",
+      "On-scene time before pickup"
+    ],
+    "pickup_datetime": [
+      "Pickup before request",
+      "Pickup before on-scene time",
+      "On-scene time before pickup",
+      "Duration mismatch above 5 minutes",
+      "Trip duration versus timestamp duration"
+    ],
+    "dropoff_datetime": [
+      "Duration mismatch above 5 minutes",
+      "Trip duration versus timestamp duration"
+    ],
+    "trip_time": [
+      "Duration mismatch above 5 minutes",
+      "Trip duration versus timestamp duration"
+    ]
+  },
+  "excluded_from_automatic_penalty": [
+    "WAV match without WAV request"
+  ],
+  "column_uniqueness_policy": "The configured composite-key uniqueness result is attributed to each member column as a shared key-constraint score. It is not a claim that each member column is individually unique.",
+  "notes": [
+    "Equal 25 percent weights are the default and can be changed in this file; weights must sum to 1.0.",
+    "Column scores use the weighted average of applicable, evidence-backed dimensions; unavailable dimensions are marked not_applicable and weights are renormalised.",
+    "Dataset score is the arithmetic mean of column scores, as specified in the project presentation.",
+    "Composite-key uniqueness is a proxy for the configured key combination, not proof of duplicate business events.",
+    "Validity and consistency findings are investigation candidates, not confirmed defects.",
+    "IQR outliers are not automatically treated as invalid values.",
+    "The WAV match/request rule is excluded pending confirmation of the official TLC business definition."
+  ]
+}

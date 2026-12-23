@@ -1,0 +1,100 @@
+{
+  "report_name": "DataPulse Controlled Error Evaluation",
+  "generated_at_utc": "2026-12-23T11:49:53.744457+00:00",
+  "synthetic_records": 2000,
+  "error_types_tested": [
+    "missing_values",
+    "invalid_categorical_format",
+    "wrong_numeric_type",
+    "statistical_outliers",
+    "duplicate_keys"
+  ],
+  "injected_error_counts": {
+    "missing_values": 20,
+    "invalid_categorical_format": 20,
+    "wrong_numeric_type": 20,
+    "statistical_outliers": 20,
+    "duplicate_keys": 20
+  },
+  "per_rule_metrics": {
+    "missing_values": {
+      "description": "20 null amount values",
+      "injected_positive_records": 20,
+      "detected_records": 20,
+      "true_positive": 20,
+      "false_positive": 0,
+      "false_negative": 0,
+      "true_negative": 1980,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "accuracy": 1.0
+    },
+    "invalid_categorical_format": {
+      "description": "20 unsupported flag values",
+      "injected_positive_records": 20,
+      "detected_records": 20,
+      "true_positive": 20,
+      "false_positive": 0,
+      "false_negative": 0,
+      "true_negative": 1980,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "accuracy": 1.0
+    },
+    "wrong_numeric_type": {
+      "description": "20 non-numeric strings in a numeric field",
+      "injected_positive_records": 20,
+      "detected_records": 20,
+      "true_positive": 20,
+      "false_positive": 0,
+      "false_negative": 0,
+      "true_negative": 1980,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "accuracy": 1.0
+    },
+    "statistical_outliers": {
+      "description": "20 extreme high amount values",
+      "injected_positive_records": 20,
+      "detected_records": 20,
+      "true_positive": 20,
+      "false_positive": 0,
+      "false_negative": 0,
+      "true_negative": 1980,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "accuracy": 1.0
+    },
+    "duplicate_keys": {
+      "description": "20 rows sharing a deliberately repeated key",
+      "injected_positive_records": 20,
+      "detected_records": 20,
+      "true_positive": 20,
+      "false_positive": 0,
+      "false_negative": 0,
+      "true_negative": 1980,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "accuracy": 1.0
+    }
+  },
+  "macro_average": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "accuracy": 1.0
+  },
+  "methodology": "Each error class has 20 independent ground-truth positive rows. Detector predictions are evaluated at row level. The duplicate detector flags all rows in repeated-key groups. This is a controlled synthetic test, not a performance estimate for naturally occurring TLC defects.",
+  "limitations": [
+    "Synthetic rules are intentionally simple and tailored to the injected cases.",
+    "The outlier detector uses a documented synthetic threshold rather than fitting a production IQR model.",
+    "Metrics do not validate the business semantics of the NYC TLC dataset.",
+    "A production evaluation should add representative clean and defective examples from independently labelled data."
+  ],
+  "status": "completed"
+}

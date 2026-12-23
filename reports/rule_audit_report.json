@@ -1,0 +1,203 @@
+{
+    "report_name": "DataPulse Accuracy and Rule Audit",
+    "generated_at_utc": "2026-12-23T10:48:46.437907+00:00",
+    "dataset": {
+        "name": "fhvhv_tripdata_2026-10.parquet",
+        "total_records": 22711570,
+        "total_columns": 25
+    },
+    "audit_summary": {
+        "rules_reviewed": 14,
+        "confirmed_defects": 0,
+        "investigation_candidates": 14,
+        "overlap_groups_from_classification": {
+            "duration_mismatch_300_seconds": [
+                "DP-F010",
+                "DP-F013"
+            ]
+        },
+        "composite_key_duplicate_groups": 31,
+        "categorical_flag_columns_checked": 5,
+        "categorical_flag_columns_with_findings": 0
+    },
+    "audit_policy": [
+        "A rule hit is not automatically a confirmed data defect.",
+        "Do not sum affected-record counts across overlapping rules.",
+        "Validate field definitions, business semantics and timestamp conventions before changing rule status.",
+        "Preserve raw data; any cleaning must write to a separate output."
+    ],
+    "findings": [
+        {
+            "source_report": "data_quality_report.json",
+            "category": "completeness",
+            "issue": "Missing values detected",
+            "columns": [
+                "originating_base_num"
+            ],
+            "affected_records": 6412418,
+            "affected_percentage": 28.2341,
+            "current_status": "requires_investigation",
+            "audit_decision": "Keep as measured completeness finding; determine whether nulls are permitted by source semantics.",
+            "audit_status": "measurement_confirmed_semantics_pending"
+        },
+        {
+            "source_report": "data_quality_report.json",
+            "category": "completeness",
+            "issue": "Missing values detected",
+            "columns": [
+                "on_scene_datetime"
+            ],
+            "affected_records": 54,
+            "affected_percentage": 0.0002,
+            "current_status": "requires_investigation",
+            "audit_decision": "Keep as measured completeness finding; determine whether nulls are permitted by source semantics.",
+            "audit_status": "measurement_confirmed_semantics_pending"
+        },
+        {
+            "source_report": "data_quality_report.json",
+            "category": "validity",
+            "issue": "Zero trip distance",
+            "columns": [],
+            "affected_records": 2759,
+            "affected_percentage": 0.0121,
+            "current_status": "requires_investigation",
+            "audit_decision": "Retain as candidate; verify legitimate edge cases and source recording behaviour.",
+            "audit_status": "business_rule_validation_required"
+        },
+        {
+            "source_report": "data_quality_report.json",
+            "category": "validity",
+            "issue": "Zero trip duration",
+            "columns": [],
+            "affected_records": 84,
+            "affected_percentage": 0.0004,
+            "current_status": "requires_investigation",
+            "audit_decision": "Retain as candidate; verify legitimate edge cases and source recording behaviour.",
+            "audit_status": "business_rule_validation_required"
+        },
+        {
+            "source_report": "data_quality_report.json",
+            "category": "validity",
+            "issue": "Negative passenger fare",
+            "columns": [],
+            "affected_records": 3680,
+            "affected_percentage": 0.0162,
+            "current_status": "requires_investigation",
+            "audit_decision": "Retain as candidate; refunds, adjustments or corrections may explain negative monetary values.",
+            "audit_status": "business_rule_validation_required"
+        },
+        {
+            "source_report": "data_quality_report.json",
+            "category": "validity",
+            "issue": "Negative driver payment",
+            "columns": [],
+            "affected_records": 7,
+            "affected_percentage": 0.0,
+            "current_status": "requires_investigation",
+            "audit_decision": "Retain as candidate; refunds, adjustments or corrections may explain negative monetary values.",
+            "audit_status": "business_rule_validation_required"
+        },
+        {
+            "source_report": "data_quality_report.json",
+            "category": "consistency",
+            "issue": "Pickup before request",
+            "columns": [],
+            "affected_records": 266597,
+            "affected_percentage": 1.1738,
+            "current_status": "requires_investigation",
+            "audit_decision": "Review timestamp definitions, timezone and event semantics before treating as a violation.",
+            "audit_status": "timestamp_semantics_required"
+        },
+        {
+            "source_report": "data_quality_report.json",
+            "category": "consistency",
+            "issue": "Pickup before on-scene time",
+            "columns": [],
+            "affected_records": 235,
+            "affected_percentage": 0.001,
+            "current_status": "requires_investigation",
+            "audit_decision": "Review timestamp definitions, timezone and event semantics before treating as a violation.",
+            "audit_status": "timestamp_semantics_required"
+        },
+        {
+            "source_report": "data_quality_report.json",
+            "category": "validity",
+            "issue": "Trip duration exceeds 2 hours",
+            "columns": [],
+            "affected_records": 15504,
+            "affected_percentage": 0.0683,
+            "current_status": "requires_investigation",
+            "audit_decision": "Retain as candidate; long trips may be legitimate. Do not classify solely by threshold.",
+            "audit_status": "threshold_review_required"
+        },
+        {
+            "source_report": "data_quality_report.json",
+            "category": "consistency",
+            "issue": "Duration mismatch above 5 minutes",
+            "columns": [],
+            "affected_records": 62391,
+            "affected_percentage": 0.2747,
+            "current_status": "requires_investigation",
+            "audit_decision": "Retain as candidate; verify trip_time units and timestamp-derived duration. Overlaps another duration rule.",
+            "audit_status": "measurement_definition_review_required"
+        },
+        {
+            "source_report": "advanced_consistency_report.json",
+            "category": "consistency",
+            "issue": "Request before on-scene time",
+            "columns": [
+                "request_datetime",
+                "on_scene_datetime"
+            ],
+            "affected_records": 409366,
+            "affected_percentage": 1.8025,
+            "current_status": "requires_investigation",
+            "audit_decision": "Retain as candidate; verify the documented business rule and source semantics.",
+            "audit_status": "business_rule_validation_required"
+        },
+        {
+            "source_report": "advanced_consistency_report.json",
+            "category": "consistency",
+            "issue": "On-scene time before pickup",
+            "columns": [
+                "on_scene_datetime",
+                "pickup_datetime"
+            ],
+            "affected_records": 235,
+            "affected_percentage": 0.001,
+            "current_status": "requires_investigation",
+            "audit_decision": "Retain as candidate; verify the documented business rule and source semantics.",
+            "audit_status": "business_rule_validation_required"
+        },
+        {
+            "source_report": "advanced_consistency_report.json",
+            "category": "consistency",
+            "issue": "Trip duration versus timestamp duration",
+            "columns": [
+                "pickup_datetime",
+                "dropoff_datetime",
+                "trip_time"
+            ],
+            "affected_records": 62391,
+            "affected_percentage": 0.2747,
+            "current_status": "requires_investigation",
+            "audit_decision": "Retain as candidate; verify the documented business rule and source semantics.",
+            "audit_status": "business_rule_validation_required"
+        },
+        {
+            "source_report": "advanced_consistency_report.json",
+            "category": "consistency",
+            "issue": "WAV match without WAV request",
+            "columns": [
+                "wav_request_flag",
+                "wav_match_flag"
+            ],
+            "affected_records": 2478649,
+            "affected_percentage": 10.9136,
+            "current_status": "requires_investigation",
+            "audit_decision": "Do not mark invalid until TLC WAV request/match field semantics and allowed combinations are verified.",
+            "audit_status": "business_rule_validation_required"
+        }
+    ],
+    "analysis_status": "completed_initial_documentary_audit"
+}

@@ -1,0 +1,23 @@
+{
+  "report_name": "DataPulse Cleaning Report",
+  "generated_at_utc": "2026-12-23T11:25:38.510272+00:00",
+  "input": "C:\\Harshal\\Project\\DataPulse\\data\\raw\\fhvhv_tripdata_2026-10.parquet",
+  "output": "C:\\Harshal\\Project\\DataPulse\\data\\processed\\fhvhv_tripdata_2026-10_cleaned",
+  "raw_data_overwritten": false,
+  "records_before": 22711570,
+  "records_after_exact_deduplication": 22711570,
+  "records_after_cleaning": 22711570,
+  "exact_duplicate_rows_removed": 0,
+  "negative_trip_miles_or_time_set_null": "Only values below zero; zero values retained for investigation.",
+  "categorical_flags_standardised": [
+    "shared_request_flag",
+    "shared_match_flag",
+    "access_a_ride_flag",
+    "wav_request_flag",
+    "wav_match_flag"
+  ],
+  "financial_negative_values_preserved": true,
+  "timestamp_anomalies_preserved": true,
+  "cleaning_policy": "Conservative transformations only. Potential business-rule anomalies are preserved rather than silently deleted.",
+  "status": "completed"
+}

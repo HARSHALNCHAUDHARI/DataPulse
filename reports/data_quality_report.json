@@ -1,0 +1,391 @@
+{
+    "dataset": {
+        "name": "fhvhv_tripdata_2026-10.parquet",
+        "total_records": 22711570,
+        "total_columns": 25
+    },
+    "column_types": {
+        "hvfhs_license_num": "string",
+        "dispatching_base_num": "string",
+        "originating_base_num": "string",
+        "request_datetime": "timestamp_ntz",
+        "on_scene_datetime": "timestamp_ntz",
+        "pickup_datetime": "timestamp_ntz",
+        "dropoff_datetime": "timestamp_ntz",
+        "PULocationID": "int",
+        "DOLocationID": "int",
+        "trip_miles": "double",
+        "trip_time": "bigint",
+        "base_passenger_fare": "double",
+        "tolls": "double",
+        "bcf": "double",
+        "sales_tax": "double",
+        "congestion_surcharge": "double",
+        "airport_fee": "double",
+        "tips": "double",
+        "driver_pay": "double",
+        "shared_request_flag": "string",
+        "shared_match_flag": "string",
+        "access_a_ride_flag": "string",
+        "wav_request_flag": "string",
+        "wav_match_flag": "string",
+        "cbd_congestion_fee": "double"
+    },
+    "quality_dimensions": {
+        "completeness": {
+            "columns_analysed": 25,
+            "columns_with_missing_values": 2,
+            "total_missing_values": 6412472,
+            "overall_missing_percentage": 1.1294,
+            "overall_completeness_percentage": 98.8706,
+            "missing_value_summary": {
+                "hvfhs_license_num": {
+                    "total_records": 22711570,
+                    "missing_count": 0,
+                    "non_missing_count": 22711570,
+                    "missing_percentage": 0.0,
+                    "completeness_percentage": 100.0
+                },
+                "dispatching_base_num": {
+                    "total_records": 22711570,
+                    "missing_count": 0,
+                    "non_missing_count": 22711570,
+                    "missing_percentage": 0.0,
+                    "completeness_percentage": 100.0
+                },
+                "originating_base_num": {
+                    "total_records": 22711570,
+                    "missing_count": 6412418,
+                    "non_missing_count": 16299152,
+                    "missing_percentage": 28.2341,
+                    "completeness_percentage": 71.7659
+                },
+                "request_datetime": {
+                    "total_records": 22711570,
+                    "missing_count": 0,
+                    "non_missing_count": 22711570,
+                    "missing_percentage": 0.0,
+                    "completeness_percentage": 100.0
+                },
+                "on_scene_datetime": {
+                    "total_records": 22711570,
+                    "missing_count": 54,
+                    "non_missing_count": 22711516,
+                    "missing_percentage": 0.0002,
+                    "completeness_percentage": 99.9998
+                },
+                "pickup_datetime": {
+                    "total_records": 22711570,
+                    "missing_count": 0,
+                    "non_missing_count": 22711570,
+                    "missing_percentage": 0.0,
+                    "completeness_percentage": 100.0
+                },
+                "dropoff_datetime": {
+                    "total_records": 22711570,
+                    "missing_count": 0,
+                    "non_missing_count": 22711570,
+                    "missing_percentage": 0.0,
+                    "completeness_percentage": 100.0
+                },
+                "PULocationID": {
+                    "total_records": 22711570,
+                    "missing_count": 0,
+                    "non_missing_count": 22711570,
+                    "missing_percentage": 0.0,
+                    "completeness_percentage": 100.0
+                },
+                "DOLocationID": {
+                    "total_records": 22711570,
+                    "missing_count": 0,
+                    "non_missing_count": 22711570,
+                    "missing_percentage": 0.0,
+                    "completeness_percentage": 100.0
+                },
+                "trip_miles": {
+                    "total_records": 22711570,
+                    "missing_count": 0,
+                    "non_missing_count": 22711570,
+                    "missing_percentage": 0.0,
+                    "completeness_percentage": 100.0
+                },
+                "trip_time": {
+                    "total_records": 22711570,
+                    "missing_count": 0,
+                    "non_missing_count": 22711570,
+                    "missing_percentage": 0.0,
+                    "completeness_percentage": 100.0
+                },
+                "base_passenger_fare": {
+                    "total_records": 22711570,
+                    "missing_count": 0,
+                    "non_missing_count": 22711570,
+                    "missing_percentage": 0.0,
+                    "completeness_percentage": 100.0
+                },
+                "tolls": {
+                    "total_records": 22711570,
+                    "missing_count": 0,
+                    "non_missing_count": 22711570,
+                    "missing_percentage": 0.0,
+                    "completeness_percentage": 100.0
+                },
+                "bcf": {
+                    "total_records": 22711570,
+                    "missing_count": 0,
+                    "non_missing_count": 22711570,
+                    "missing_percentage": 0.0,
+                    "completeness_percentage": 100.0
+                },
+                "sales_tax": {
+                    "total_records": 22711570,
+                    "missing_count": 0,
+                    "non_missing_count": 22711570,
+                    "missing_percentage": 0.0,
+                    "completeness_percentage": 100.0
+                },
+                "congestion_surcharge": {
+                    "total_records": 22711570,
+                    "missing_count": 0,
+                    "non_missing_count": 22711570,
+                    "missing_percentage": 0.0,
+                    "completeness_percentage": 100.0
+                },
+                "airport_fee": {
+                    "total_records": 22711570,
+                    "missing_count": 0,
+                    "non_missing_count": 22711570,
+                    "missing_percentage": 0.0,
+                    "completeness_percentage": 100.0
+                },
+                "tips": {
+                    "total_records": 22711570,
+                    "missing_count": 0,
+                    "non_missing_count": 22711570,
+                    "missing_percentage": 0.0,
+                    "completeness_percentage": 100.0
+                },
+                "driver_pay": {
+                    "total_records": 22711570,
+                    "missing_count": 0,
+                    "non_missing_count": 22711570,
+                    "missing_percentage": 0.0,
+                    "completeness_percentage": 100.0
+                },
+                "shared_request_flag": {
+                    "total_records": 22711570,
+                    "missing_count": 0,
+                    "non_missing_count": 22711570,
+                    "missing_percentage": 0.0,
+                    "completeness_percentage": 100.0
+                },
+                "shared_match_flag": {
+                    "total_records": 22711570,
+                    "missing_count": 0,
+                    "non_missing_count": 22711570,
+                    "missing_percentage": 0.0,
+                    "completeness_percentage": 100.0
+                },
+                "access_a_ride_flag": {
+                    "total_records": 22711570,
+                    "missing_count": 0,
+                    "non_missing_count": 22711570,
+                    "missing_percentage": 0.0,
+                    "completeness_percentage": 100.0
+                },
+                "wav_request_flag": {
+                    "total_records": 22711570,
+                    "missing_count": 0,
+                    "non_missing_count": 22711570,
+                    "missing_percentage": 0.0,
+                    "completeness_percentage": 100.0
+                },
+                "wav_match_flag": {
+                    "total_records": 22711570,
+                    "missing_count": 0,
+                    "non_missing_count": 22711570,
+                    "missing_percentage": 0.0,
+                    "completeness_percentage": 100.0
+                },
+                "cbd_congestion_fee": {
+                    "total_records": 22711570,
+                    "missing_count": 0,
+                    "non_missing_count": 22711570,
+                    "missing_percentage": 0.0,
+                    "completeness_percentage": 100.0
+                }
+            },
+            "validation_checks_performed": 1,
+            "validation_checks_with_findings": 0
+        },
+        "uniqueness": {
+            "records_analysed": 22711570,
+            "distinct_records": 22711570,
+            "duplicate_groups": 0,
+            "duplicate_excess_records": 0,
+            "duplicate_percentage": 0.0,
+            "unique_percentage": 100.0,
+            "analysis_method": "SHA-256 fingerprinting followed by full-column verification of candidate groups",
+            "analysis_status": "completed"
+        },
+        "validity": {
+            "checks_performed": 7,
+            "checks_with_findings": 5
+        },
+        "consistency": {
+            "checks_performed": 5,
+            "checks_with_findings": 3
+        }
+    },
+    "validation_results": {
+        "Negative trip distance": {
+            "affected_records": 0,
+            "affected_percentage": 0.0
+        },
+        "Zero trip distance": {
+            "affected_records": 2759,
+            "affected_percentage": 0.0121
+        },
+        "Negative trip duration": {
+            "affected_records": 0,
+            "affected_percentage": 0.0
+        },
+        "Zero trip duration": {
+            "affected_records": 84,
+            "affected_percentage": 0.0004
+        },
+        "Negative passenger fare": {
+            "affected_records": 3680,
+            "affected_percentage": 0.0162
+        },
+        "Negative driver payment": {
+            "affected_records": 7,
+            "affected_percentage": 0.0
+        },
+        "Drop-off before pickup": {
+            "affected_records": 0,
+            "affected_percentage": 0.0
+        },
+        "Pickup before request": {
+            "affected_records": 266597,
+            "affected_percentage": 1.1738
+        },
+        "Pickup before on-scene time": {
+            "affected_records": 235,
+            "affected_percentage": 0.001
+        },
+        "Drop-off before on-scene time": {
+            "affected_records": 0,
+            "affected_percentage": 0.0
+        },
+        "Trip duration exceeds 2 hours": {
+            "affected_records": 15504,
+            "affected_percentage": 0.0683
+        },
+        "Duration mismatch above 5 minutes": {
+            "affected_records": 62391,
+            "affected_percentage": 0.2747
+        },
+        "Missing timestamps for duration comparison": {
+            "affected_records": 0,
+            "affected_percentage": 0.0
+        }
+    },
+    "findings": [
+        {
+            "category": "completeness",
+            "column": "originating_base_num",
+            "issue": "Missing values detected",
+            "affected_records": 6412418,
+            "affected_percentage": 28.2341,
+            "severity": "high",
+            "status": "requires_investigation"
+        },
+        {
+            "category": "completeness",
+            "column": "on_scene_datetime",
+            "issue": "Missing values detected",
+            "affected_records": 54,
+            "affected_percentage": 0.0002,
+            "severity": "low",
+            "status": "requires_investigation"
+        },
+        {
+            "category": "validity",
+            "column": null,
+            "issue": "Zero trip distance",
+            "affected_records": 2759,
+            "affected_percentage": 0.0121,
+            "severity": "low",
+            "status": "requires_investigation"
+        },
+        {
+            "category": "validity",
+            "column": null,
+            "issue": "Zero trip duration",
+            "affected_records": 84,
+            "affected_percentage": 0.0004,
+            "severity": "low",
+            "status": "requires_investigation"
+        },
+        {
+            "category": "validity",
+            "column": null,
+            "issue": "Negative passenger fare",
+            "affected_records": 3680,
+            "affected_percentage": 0.0162,
+            "severity": "low",
+            "status": "requires_investigation"
+        },
+        {
+            "category": "validity",
+            "column": null,
+            "issue": "Negative driver payment",
+            "affected_records": 7,
+            "affected_percentage": 0.0,
+            "severity": "low",
+            "status": "requires_investigation"
+        },
+        {
+            "category": "consistency",
+            "column": null,
+            "issue": "Pickup before request",
+            "affected_records": 266597,
+            "affected_percentage": 1.1738,
+            "severity": "medium",
+            "status": "requires_investigation"
+        },
+        {
+            "category": "consistency",
+            "column": null,
+            "issue": "Pickup before on-scene time",
+            "affected_records": 235,
+            "affected_percentage": 0.001,
+            "severity": "low",
+            "status": "requires_investigation"
+        },
+        {
+            "category": "validity",
+            "column": null,
+            "issue": "Trip duration exceeds 2 hours",
+            "affected_records": 15504,
+            "affected_percentage": 0.0683,
+            "severity": "low",
+            "status": "requires_investigation"
+        },
+        {
+            "category": "consistency",
+            "column": null,
+            "issue": "Duration mismatch above 5 minutes",
+            "affected_records": 62391,
+            "affected_percentage": 0.2747,
+            "severity": "low",
+            "status": "requires_investigation"
+        }
+    ],
+    "quality_score": {
+        "overall": null,
+        "status": "pending_evaluation",
+        "reason": "All four quality dimensions have been integrated. Scoring rules and evaluation against labelled ground truth are still required."
+    }
+}

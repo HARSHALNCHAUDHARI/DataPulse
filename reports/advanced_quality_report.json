@@ -1,0 +1,169 @@
+{
+    "report_name": "DataPulse Advanced Quality Report",
+    "phase": "Phase 2 - Milestone 1",
+    "generated_at_utc": "2026-12-23T08:21:05.371672+00:00",
+    "dataset": {
+        "name": "fhvhv_tripdata_2026-10.parquet",
+        "total_records": 22711570,
+        "total_columns": 25
+    },
+    "analysis_configuration": {
+        "categorical_allowed_values": [
+            "Y",
+            "N"
+        ],
+        "numeric_columns": [
+            "trip_miles",
+            "trip_time",
+            "base_passenger_fare",
+            "driver_pay",
+            "tips"
+        ],
+        "outlier_method": "IQR",
+        "iqr_multiplier": 1.5,
+        "quantile_relative_error": 0.01
+    },
+    "categorical_integrity": {
+        "columns_analysed": 5,
+        "columns_with_findings": 0,
+        "results": {
+            "shared_request_flag": {
+                "allowed_values": [
+                    "Y",
+                    "N"
+                ],
+                "valid_records": 22711570,
+                "invalid_records": 0,
+                "null_records": 0,
+                "invalid_percentage": 0.0,
+                "status": "no_invalid_values_detected"
+            },
+            "shared_match_flag": {
+                "allowed_values": [
+                    "Y",
+                    "N"
+                ],
+                "valid_records": 22711570,
+                "invalid_records": 0,
+                "null_records": 0,
+                "invalid_percentage": 0.0,
+                "status": "no_invalid_values_detected"
+            },
+            "access_a_ride_flag": {
+                "allowed_values": [
+                    "Y",
+                    "N"
+                ],
+                "valid_records": 22711570,
+                "invalid_records": 0,
+                "null_records": 0,
+                "invalid_percentage": 0.0,
+                "status": "no_invalid_values_detected"
+            },
+            "wav_request_flag": {
+                "allowed_values": [
+                    "Y",
+                    "N"
+                ],
+                "valid_records": 22711570,
+                "invalid_records": 0,
+                "null_records": 0,
+                "invalid_percentage": 0.0,
+                "status": "no_invalid_values_detected"
+            },
+            "wav_match_flag": {
+                "allowed_values": [
+                    "Y",
+                    "N"
+                ],
+                "valid_records": 22711570,
+                "invalid_records": 0,
+                "null_records": 0,
+                "invalid_percentage": 0.0,
+                "status": "no_invalid_values_detected"
+            }
+        }
+    },
+    "statistical_anomalies": {
+        "columns_analysed": 5,
+        "columns_with_outlier_candidates": 5,
+        "results": {
+            "trip_miles": {
+                "method": "Interquartile Range (IQR)",
+                "quantile_relative_error": 0.01,
+                "q1": 1.48,
+                "q3": 5.99,
+                "iqr": 4.51,
+                "lower_fence": -5.285,
+                "upper_fence": 12.755,
+                "valid_records": 22711570,
+                "lower_outliers": 0,
+                "upper_outliers": 1859534,
+                "total_outlier_candidates": 1859534,
+                "outlier_percentage": 8.1876,
+                "status": "outlier_candidates_detected"
+            },
+            "trip_time": {
+                "method": "Interquartile Range (IQR)",
+                "quantile_relative_error": 0.01,
+                "q1": 599.0,
+                "q3": 1586.0,
+                "iqr": 987.0,
+                "lower_fence": -881.5,
+                "upper_fence": 3066.5,
+                "valid_records": 22711570,
+                "lower_outliers": 0,
+                "upper_outliers": 1050439,
+                "total_outlier_candidates": 1050439,
+                "outlier_percentage": 4.6251,
+                "status": "outlier_candidates_detected"
+            },
+            "base_passenger_fare": {
+                "method": "Interquartile Range (IQR)",
+                "quantile_relative_error": 0.01,
+                "q1": 12.54,
+                "q3": 34.83,
+                "iqr": 22.29,
+                "lower_fence": -20.895,
+                "upper_fence": 68.265,
+                "valid_records": 22711570,
+                "lower_outliers": 52,
+                "upper_outliers": 1619250,
+                "total_outlier_candidates": 1619302,
+                "outlier_percentage": 7.1299,
+                "status": "outlier_candidates_detected"
+            },
+            "driver_pay": {
+                "method": "Interquartile Range (IQR)",
+                "quantile_relative_error": 0.01,
+                "q1": 9.53,
+                "q3": 27.85,
+                "iqr": 18.32,
+                "lower_fence": -17.95,
+                "upper_fence": 55.33,
+                "valid_records": 22711570,
+                "lower_outliers": 1,
+                "upper_outliers": 1350047,
+                "total_outlier_candidates": 1350048,
+                "outlier_percentage": 5.9443,
+                "status": "outlier_candidates_detected"
+            },
+            "tips": {
+                "method": "Interquartile Range (IQR)",
+                "quantile_relative_error": 0.01,
+                "q1": 0.0,
+                "q3": 0.0,
+                "iqr": 0.0,
+                "lower_fence": 0.0,
+                "upper_fence": 0.0,
+                "valid_records": 22711570,
+                "lower_outliers": 0,
+                "upper_outliers": 4432318,
+                "total_outlier_candidates": 4432318,
+                "outlier_percentage": 19.5157,
+                "status": "outlier_candidates_detected"
+            }
+        }
+    },
+    "interpretation_note": "Statistical outliers and unexpected categorical values are investigation candidates. They are not automatically confirmed data defects."
+}

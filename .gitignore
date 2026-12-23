@@ -1,0 +1,44 @@
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
+# Large datasets
+data/raw/
+data/processed/
+
+# Python environment
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Secrets
+.env

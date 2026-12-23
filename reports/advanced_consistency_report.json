@@ -1,0 +1,160 @@
+{
+    "report_name": "DataPulse Advanced Consistency Report",
+    "phase": "Phase 2 - Milestone 3",
+    "generated_at_utc": "2026-12-23T08:37:08.948965+00:00",
+    "dataset": {
+        "name": "fhvhv_tripdata_2026-10.parquet",
+        "total_records": 22711570,
+        "total_columns": 25
+    },
+    "analysis_configuration": {
+        "duration_tolerance_seconds": 300,
+        "severity_thresholds": {
+            "high": "Affected percentage >= 5%",
+            "medium": "Affected percentage >= 1% and < 5%",
+            "low": "Affected percentage < 1%"
+        }
+    },
+    "consistency_summary": {
+        "checks_performed": 7,
+        "checks_with_findings": 4,
+        "total_findings": 4,
+        "severity_summary": {
+            "high": 1,
+            "medium": 1,
+            "low": 2
+        }
+    },
+    "check_results": [
+        {
+            "check_name": "Request before on-scene time",
+            "columns": [
+                "request_datetime",
+                "on_scene_datetime"
+            ],
+            "affected_records": 409366,
+            "rule": "request_datetime should not be later than on_scene_datetime.",
+            "status": "requires_investigation"
+        },
+        {
+            "check_name": "On-scene time before pickup",
+            "columns": [
+                "on_scene_datetime",
+                "pickup_datetime"
+            ],
+            "affected_records": 235,
+            "rule": "on_scene_datetime should not be later than pickup_datetime.",
+            "status": "requires_investigation"
+        },
+        {
+            "check_name": "Pickup before drop-off",
+            "columns": [
+                "pickup_datetime",
+                "dropoff_datetime"
+            ],
+            "affected_records": 0,
+            "rule": "pickup_datetime should not be later than dropoff_datetime.",
+            "status": "no_findings_detected"
+        },
+        {
+            "check_name": "Trip duration versus timestamp duration",
+            "columns": [
+                "pickup_datetime",
+                "dropoff_datetime",
+                "trip_time"
+            ],
+            "comparable_records": 22711570,
+            "affected_records": 62391,
+            "tolerance_seconds": 300,
+            "rule": "The absolute difference between recorded trip_time and timestamp-derived duration should not exceed 300 seconds.",
+            "status": "requires_investigation"
+        },
+        {
+            "check_name": "Positive distance with zero duration",
+            "columns": [
+                "trip_miles",
+                "trip_time"
+            ],
+            "affected_records": 0,
+            "rule": "A trip with positive recorded distance should not have zero recorded duration.",
+            "status": "no_findings_detected"
+        },
+        {
+            "check_name": "WAV match without WAV request",
+            "columns": [
+                "wav_request_flag",
+                "wav_match_flag"
+            ],
+            "affected_records": 2478649,
+            "rule": "A WAV match should have a corresponding WAV request.",
+            "status": "requires_investigation"
+        },
+        {
+            "check_name": "Shared match without shared request",
+            "columns": [
+                "shared_request_flag",
+                "shared_match_flag"
+            ],
+            "affected_records": 0,
+            "rule": "A shared match should have a corresponding shared request.",
+            "status": "no_findings_detected"
+        }
+    ],
+    "findings": [
+        {
+            "category": "consistency",
+            "issue": "Request before on-scene time",
+            "columns": [
+                "request_datetime",
+                "on_scene_datetime"
+            ],
+            "affected_records": 409366,
+            "affected_percentage": 1.8025,
+            "severity": "medium",
+            "status": "requires_investigation",
+            "rule": "request_datetime should not be later than on_scene_datetime."
+        },
+        {
+            "category": "consistency",
+            "issue": "On-scene time before pickup",
+            "columns": [
+                "on_scene_datetime",
+                "pickup_datetime"
+            ],
+            "affected_records": 235,
+            "affected_percentage": 0.001,
+            "severity": "low",
+            "status": "requires_investigation",
+            "rule": "on_scene_datetime should not be later than pickup_datetime."
+        },
+        {
+            "category": "consistency",
+            "issue": "Trip duration versus timestamp duration",
+            "columns": [
+                "pickup_datetime",
+                "dropoff_datetime",
+                "trip_time"
+            ],
+            "affected_records": 62391,
+            "affected_percentage": 0.2747,
+            "severity": "low",
+            "status": "requires_investigation",
+            "rule": "The absolute difference between recorded trip_time and timestamp-derived duration should not exceed 300 seconds."
+        },
+        {
+            "category": "consistency",
+            "issue": "WAV match without WAV request",
+            "columns": [
+                "wav_request_flag",
+                "wav_match_flag"
+            ],
+            "affected_records": 2478649,
+            "affected_percentage": 10.9136,
+            "severity": "high",
+            "status": "requires_investigation",
+            "rule": "A WAV match should have a corresponding WAV request."
+        }
+    ],
+    "interpretation_note": "Consistency findings are investigation candidates. Severity represents investigation priority and does not confirm that a record is defective. Business assumptions should be verified before treating any finding as a confirmed data issue.",
+    "analysis_status": "completed"
+}

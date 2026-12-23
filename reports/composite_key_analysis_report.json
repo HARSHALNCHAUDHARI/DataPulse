@@ -1,0 +1,35 @@
+{
+    "report_name": "DataPulse Composite-Key Uniqueness Report",
+    "phase": "Phase 2 - Milestone 2",
+    "generated_at_utc": "2026-12-23T08:31:55.536927+00:00",
+    "dataset": {
+        "name": "fhvhv_tripdata_2026-10.parquet",
+        "total_records": 22711570,
+        "total_columns": 25
+    },
+    "analysis_method": "Group records using the defined composite key and identify keys appearing more than once.",
+    "interpretation_note": "Repeated composite keys are potential duplicate trip candidates. They are not automatically confirmed duplicate records. Further inspection of the original records is required.",
+    "composite_key_analysis": {
+        "key_definition": {
+            "description": "Provider, dispatching base, pickup and drop-off timestamps, pickup location and drop-off location.",
+            "columns": [
+                "hvfhs_license_num",
+                "dispatching_base_num",
+                "pickup_datetime",
+                "dropoff_datetime",
+                "PULocationID",
+                "DOLocationID"
+            ]
+        },
+        "records_analysed": 22711570,
+        "records_excluded_due_to_missing_key_values": 0,
+        "duplicate_key_groups": 31,
+        "records_in_duplicate_key_groups": 62,
+        "duplicate_excess_records": 31,
+        "largest_duplicate_group_size": 2,
+        "affected_records_percentage": 0.0003,
+        "duplicate_excess_percentage": 0.0001,
+        "status": "potential_duplicate_keys_detected"
+    },
+    "analysis_status": "completed"
+}

@@ -1,0 +1,325 @@
+{
+    "dataset_name": "fhvhv_tripdata_2026-10.parquet",
+    "total_rows": 22711570,
+    "total_columns": 25,
+    "total_cells": 567789250,
+    "column_types": {
+        "hvfhs_license_num": "string",
+        "dispatching_base_num": "string",
+        "originating_base_num": "string",
+        "request_datetime": "timestamp_ntz",
+        "on_scene_datetime": "timestamp_ntz",
+        "pickup_datetime": "timestamp_ntz",
+        "dropoff_datetime": "timestamp_ntz",
+        "PULocationID": "int",
+        "DOLocationID": "int",
+        "trip_miles": "double",
+        "trip_time": "bigint",
+        "base_passenger_fare": "double",
+        "tolls": "double",
+        "bcf": "double",
+        "sales_tax": "double",
+        "congestion_surcharge": "double",
+        "airport_fee": "double",
+        "tips": "double",
+        "driver_pay": "double",
+        "shared_request_flag": "string",
+        "shared_match_flag": "string",
+        "access_a_ride_flag": "string",
+        "wav_request_flag": "string",
+        "wav_match_flag": "string",
+        "cbd_congestion_fee": "double"
+    },
+    "missing_values": {
+        "hvfhs_license_num": 0,
+        "dispatching_base_num": 0,
+        "originating_base_num": 6412418,
+        "request_datetime": 0,
+        "on_scene_datetime": 54,
+        "pickup_datetime": 0,
+        "dropoff_datetime": 0,
+        "PULocationID": 0,
+        "DOLocationID": 0,
+        "trip_miles": 0,
+        "trip_time": 0,
+        "base_passenger_fare": 0,
+        "tolls": 0,
+        "bcf": 0,
+        "sales_tax": 0,
+        "congestion_surcharge": 0,
+        "airport_fee": 0,
+        "tips": 0,
+        "driver_pay": 0,
+        "shared_request_flag": 0,
+        "shared_match_flag": 0,
+        "access_a_ride_flag": 0,
+        "wav_request_flag": 0,
+        "wav_match_flag": 0,
+        "cbd_congestion_fee": 0
+    },
+    "completeness": {
+        "total_missing_values": 6412472,
+        "columns_with_missing_values": 2,
+        "overall_missing_percentage": 1.1294,
+        "overall_completeness_percentage": 98.8706,
+        "missing_value_summary": {
+            "hvfhs_license_num": {
+                "total_records": 22711570,
+                "missing_count": 0,
+                "non_missing_count": 22711570,
+                "missing_percentage": 0.0,
+                "completeness_percentage": 100.0
+            },
+            "dispatching_base_num": {
+                "total_records": 22711570,
+                "missing_count": 0,
+                "non_missing_count": 22711570,
+                "missing_percentage": 0.0,
+                "completeness_percentage": 100.0
+            },
+            "originating_base_num": {
+                "total_records": 22711570,
+                "missing_count": 6412418,
+                "non_missing_count": 16299152,
+                "missing_percentage": 28.2341,
+                "completeness_percentage": 71.7659
+            },
+            "request_datetime": {
+                "total_records": 22711570,
+                "missing_count": 0,
+                "non_missing_count": 22711570,
+                "missing_percentage": 0.0,
+                "completeness_percentage": 100.0
+            },
+            "on_scene_datetime": {
+                "total_records": 22711570,
+                "missing_count": 54,
+                "non_missing_count": 22711516,
+                "missing_percentage": 0.0002,
+                "completeness_percentage": 99.9998
+            },
+            "pickup_datetime": {
+                "total_records": 22711570,
+                "missing_count": 0,
+                "non_missing_count": 22711570,
+                "missing_percentage": 0.0,
+                "completeness_percentage": 100.0
+            },
+            "dropoff_datetime": {
+                "total_records": 22711570,
+                "missing_count": 0,
+                "non_missing_count": 22711570,
+                "missing_percentage": 0.0,
+                "completeness_percentage": 100.0
+            },
+            "PULocationID": {
+                "total_records": 22711570,
+                "missing_count": 0,
+                "non_missing_count": 22711570,
+                "missing_percentage": 0.0,
+                "completeness_percentage": 100.0
+            },
+            "DOLocationID": {
+                "total_records": 22711570,
+                "missing_count": 0,
+                "non_missing_count": 22711570,
+                "missing_percentage": 0.0,
+                "completeness_percentage": 100.0
+            },
+            "trip_miles": {
+                "total_records": 22711570,
+                "missing_count": 0,
+                "non_missing_count": 22711570,
+                "missing_percentage": 0.0,
+                "completeness_percentage": 100.0
+            },
+            "trip_time": {
+                "total_records": 22711570,
+                "missing_count": 0,
+                "non_missing_count": 22711570,
+                "missing_percentage": 0.0,
+                "completeness_percentage": 100.0
+            },
+            "base_passenger_fare": {
+                "total_records": 22711570,
+                "missing_count": 0,
+                "non_missing_count": 22711570,
+                "missing_percentage": 0.0,
+                "completeness_percentage": 100.0
+            },
+            "tolls": {
+                "total_records": 22711570,
+                "missing_count": 0,
+                "non_missing_count": 22711570,
+                "missing_percentage": 0.0,
+                "completeness_percentage": 100.0
+            },
+            "bcf": {
+                "total_records": 22711570,
+                "missing_count": 0,
+                "non_missing_count": 22711570,
+                "missing_percentage": 0.0,
+                "completeness_percentage": 100.0
+            },
+            "sales_tax": {
+                "total_records": 22711570,
+                "missing_count": 0,
+                "non_missing_count": 22711570,
+                "missing_percentage": 0.0,
+                "completeness_percentage": 100.0
+            },
+            "congestion_surcharge": {
+                "total_records": 22711570,
+                "missing_count": 0,
+                "non_missing_count": 22711570,
+                "missing_percentage": 0.0,
+                "completeness_percentage": 100.0
+            },
+            "airport_fee": {
+                "total_records": 22711570,
+                "missing_count": 0,
+                "non_missing_count": 22711570,
+                "missing_percentage": 0.0,
+                "completeness_percentage": 100.0
+            },
+            "tips": {
+                "total_records": 22711570,
+                "missing_count": 0,
+                "non_missing_count": 22711570,
+                "missing_percentage": 0.0,
+                "completeness_percentage": 100.0
+            },
+            "driver_pay": {
+                "total_records": 22711570,
+                "missing_count": 0,
+                "non_missing_count": 22711570,
+                "missing_percentage": 0.0,
+                "completeness_percentage": 100.0
+            },
+            "shared_request_flag": {
+                "total_records": 22711570,
+                "missing_count": 0,
+                "non_missing_count": 22711570,
+                "missing_percentage": 0.0,
+                "completeness_percentage": 100.0
+            },
+            "shared_match_flag": {
+                "total_records": 22711570,
+                "missing_count": 0,
+                "non_missing_count": 22711570,
+                "missing_percentage": 0.0,
+                "completeness_percentage": 100.0
+            },
+            "access_a_ride_flag": {
+                "total_records": 22711570,
+                "missing_count": 0,
+                "non_missing_count": 22711570,
+                "missing_percentage": 0.0,
+                "completeness_percentage": 100.0
+            },
+            "wav_request_flag": {
+                "total_records": 22711570,
+                "missing_count": 0,
+                "non_missing_count": 22711570,
+                "missing_percentage": 0.0,
+                "completeness_percentage": 100.0
+            },
+            "wav_match_flag": {
+                "total_records": 22711570,
+                "missing_count": 0,
+                "non_missing_count": 22711570,
+                "missing_percentage": 0.0,
+                "completeness_percentage": 100.0
+            },
+            "cbd_congestion_fee": {
+                "total_records": 22711570,
+                "missing_count": 0,
+                "non_missing_count": 22711570,
+                "missing_percentage": 0.0,
+                "completeness_percentage": 100.0
+            }
+        }
+    },
+    "numeric_summary": [
+        {
+            "summary": "count",
+            "PULocationID": "22711570",
+            "DOLocationID": "22711570",
+            "trip_miles": "22711570",
+            "trip_time": "22711570",
+            "base_passenger_fare": "22711570",
+            "tolls": "22711570",
+            "bcf": "22711570",
+            "sales_tax": "22711570",
+            "congestion_surcharge": "22711570",
+            "airport_fee": "22711570",
+            "tips": "22711570",
+            "driver_pay": "22711570",
+            "cbd_congestion_fee": "22711570"
+        },
+        {
+            "summary": "mean",
+            "PULocationID": "138.20458686915964",
+            "DOLocationID": "142.45676683734325",
+            "trip_miles": "4.949089070548339",
+            "trip_time": "1233.1625259724449",
+            "base_passenger_fare": "28.800013291023202",
+            "tolls": "1.1856301387334343",
+            "bcf": "0.6350551278469788",
+            "sales_tax": "2.3312772573550125",
+            "congestion_surcharge": "0.9643388369892526",
+            "airport_fee": "0.29398424679579616",
+            "tips": "1.3532327699069262",
+            "driver_pay": "22.230818552400585",
+            "cbd_congestion_fee": "0.5010031450930077"
+        },
+        {
+            "summary": "stddev",
+            "PULocationID": "74.72022885306491",
+            "DOLocationID": "78.40270026566152",
+            "trip_miles": "5.976977073086001",
+            "trip_time": "908.0029193930549",
+            "base_passenger_fare": "27.270480301043964",
+            "tolls": "3.7866305783433454",
+            "bcf": "0.6313798186368214",
+            "sales_tax": "2.2340669217181985",
+            "congestion_surcharge": "1.3116250606185427",
+            "airport_fee": "0.9734314871356964",
+            "tips": "4.06575301405824",
+            "driver_pay": "19.83831090895198",
+            "cbd_congestion_fee": "0.7074629025427166"
+        },
+        {
+            "summary": "min",
+            "PULocationID": "1",
+            "DOLocationID": "1",
+            "trip_miles": "0.0",
+            "trip_time": "0",
+            "base_passenger_fare": "-200.62",
+            "tolls": "0.0",
+            "bcf": "0.0",
+            "sales_tax": "0.0",
+            "congestion_surcharge": "0.0",
+            "airport_fee": "0.0",
+            "tips": "0.0",
+            "driver_pay": "-22.02",
+            "cbd_congestion_fee": "0.0"
+        },
+        {
+            "summary": "max",
+            "PULocationID": "265",
+            "DOLocationID": "265",
+            "trip_miles": "385.115",
+            "trip_time": "51588",
+            "base_passenger_fare": "1815.06",
+            "tolls": "76.57",
+            "bcf": "40.81",
+            "sales_tax": "140.03",
+            "congestion_surcharge": "5.5",
+            "airport_fee": "8.5",
+            "tips": "321.79",
+            "driver_pay": "1259.85",
+            "cbd_congestion_fee": "3.0"
+        }
+    ]
+}

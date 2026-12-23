@@ -1,0 +1,16 @@
+{
+    "analysis": "Duplicate Record Analysis",
+    "dataset": "fhvhv_tripdata_2026-10.parquet",
+    "total_records": 22711570,
+    "total_columns": 25,
+    "distinct_fingerprints": 22711570,
+    "distinct_records": 22711570,
+    "duplicate_groups": 0,
+    "records_in_duplicate_groups": 0,
+    "duplicate_excess_records": 0,
+    "duplicate_percentage": 0.0,
+    "analysis_method": "SHA-256 fingerprinting followed by full-column verification of candidate groups",
+    "analysis_status": "completed",
+    "generated_at": "2026-12-20T20:41:04.236289",
+    "sample_duplicate_groups": []
+}
